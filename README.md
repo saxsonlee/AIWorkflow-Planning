@@ -1,4 +1,5 @@
 # Planning
+此项目已合并至AIWorkFlow，后续不再维护
 
 ## 简介
 
